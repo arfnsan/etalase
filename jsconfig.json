@@ -1,0 +1,11 @@
+{
+    "compilerOptions": {
+        "baseUrl": ".",
+        "paths": {
+            "@/*": ["./src/*"]
+        }
+    }
+
+    // Pesan error tersebut muncul karena peringatan dari VS Code versi baru
+    // bahwa opsi "baseUrl" sudah dianggap usang (deprecated) untuk TypeScript versi 7.0 nanti.
+}
