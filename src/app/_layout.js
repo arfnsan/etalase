@@ -9,15 +9,15 @@ export default function LayoutUtama() {
         <>
             <StatusBar style="dark" />
             <Stack
-            screenOptions={{
-                headerStyle: { backgroundColor: WARNA.latar },
-                headerShadowVisible: false,
-                headerTintColor: WARNA.teks,
-                headerTitleStyle: { fontWeight: "bold" },
-                contentStyle: { backgroundColor: WARNA.latar },
-            }}
+                screenOptions={{
+                    headerStyle: { backgroundColor: WARNA.latar },
+                    headerShadowVisible: false,
+                    headerTintColor: WARNA.teks,
+                    headerTitleStyle: { fontWeight: "bold" },
+                    contentStyle: { backgroundColor: WARNA.latar },
+                }}
             >
-            <Stack.Screen name="index" options={{ title: "Etalase" }} />
+                <Stack.Screen name="index" options={{ title: "Etalase" }} />
             </Stack>
         </>
     );
